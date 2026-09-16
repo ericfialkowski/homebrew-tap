@@ -34,7 +34,9 @@ cask "multirun" do
   binary "multirun"
 
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/multirun"]
+    on_macos do
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/multirun"]
+    end
   end
 
   # No zap stanza required
