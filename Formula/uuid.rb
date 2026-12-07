@@ -1,26 +1,26 @@
 class Uuid < Formula
   desc "CLI tool for generating UUIDs, CUIDs, NanoIDs, ULIDs, XIDs, and MongoDB ObjectIDs"
   homepage "https://github.com/ericfialkowski/uuid-cl"
-  version "1.0.5"
+  version "1.0.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ericfialkowski/uuid-cl/releases/download/v1.0.5/uuid-darwin-arm64.tar.gz"
-      sha256 "1d93b6ff222e61dda984717898c2fedbe43e5400dfd24ba518594e7b53de1a37"
+      url "https://github.com/ericfialkowski/uuid-cl/releases/download/v1.0.6/uuid-darwin-arm64.tar.gz"
+      sha256 "c4d6e9cdadf9f703b0a4ee09bc9e5fa80a7b6550f3654f458b9e6a333cd8912a"
     else
-      url "https://github.com/ericfialkowski/uuid-cl/releases/download/v1.0.5/uuid-darwin-amd64.tar.gz"
-      sha256 "8f684908cfeefbe89b8d2acb995fd2ed8a31a2caf8353ee52b670f240a5ec072"
+      url "https://github.com/ericfialkowski/uuid-cl/releases/download/v1.0.6/uuid-darwin-amd64.tar.gz"
+      sha256 "e4f7f94f75df8d6292e2a1a93656476b27cb94c0316996f7edd127e177061c86"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ericfialkowski/uuid-cl/releases/download/v1.0.5/uuid-linux-arm64.tar.gz"
-      sha256 "12e004917933c7e10fce6836308d298eb73e64a6146bc777b907457d7e8c71c7"
+      url "https://github.com/ericfialkowski/uuid-cl/releases/download/v1.0.6/uuid-linux-arm64.tar.gz"
+      sha256 "e572587ef38fd36bb084dcc8536c65564c9f9031d30010c847627d0742dc57dc"
     else
-      url "https://github.com/ericfialkowski/uuid-cl/releases/download/v1.0.5/uuid-linux-amd64.tar.gz"
-      sha256 "58c3ea67a4507f52b7f64b231ebef96ab0cfc546fb533d1aae38c17345b9abbd"
+      url "https://github.com/ericfialkowski/uuid-cl/releases/download/v1.0.6/uuid-linux-amd64.tar.gz"
+      sha256 "0ea2590c79c1c6c6dacdab9b74b6f18685047bd98de66da151379f1c92ae5036"
     end
   end
 
